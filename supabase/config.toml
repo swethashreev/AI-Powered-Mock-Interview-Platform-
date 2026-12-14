@@ -1,0 +1,19 @@
+project_id = "interviewiq"
+
+[functions.generate-interview]
+verify_jwt = true
+
+[functions.evaluate-answer]
+verify_jwt = true
+
+[functions.generate-followup]
+verify_jwt = true
+
+[functions.generate-report]
+verify_jwt = true
+
+[functions.resume-analyzer]
+verify_jwt = true
+
+[functions.interview-ai]
+verify_jwt = true
